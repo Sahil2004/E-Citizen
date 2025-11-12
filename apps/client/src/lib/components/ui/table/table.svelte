@@ -1,0 +1,18 @@
+<script lang="ts">
+	import { cn } from "$lib/utils";
+
+	interface TableProps {
+		class?: string;
+		children?: import("svelte").Snippet;
+	}
+
+	let { class: className = "", children }: TableProps = $props();
+</script>
+
+<div class={cn("relative w-full overflow-auto", className)}>
+	<table class="w-full caption-bottom text-sm">
+		{#if children}
+			{@render children()}
+		{/if}
+	</table>
+</div>

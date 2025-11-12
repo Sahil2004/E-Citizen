@@ -1,0 +1,12 @@
+pynest-api
+asyncpg
+sqlalchemy
+greenlet
+argon2-cffi
+pydantic[email]
+python-jose[cryptography]
+nanoid
+alembic
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
